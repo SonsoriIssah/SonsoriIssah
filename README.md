@@ -12,4 +12,4 @@ I'm Sonsori Abdul-Wasiu Issah, a backend-focused software engineering student in
 - 🌱 Currently building LedgerCore, a distributed double-entry ledger and settlement system
 
 ## Say Hello!
-- 💬 Feel free to reach out about backend engineering, FastAPI, distributed systems, or fintech software
+- 💬 Feel free to reach out about backend engineering, FastAPI, Spring Boot, distributed systems, or fintech software
